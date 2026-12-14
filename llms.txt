@@ -9,10 +9,10 @@ Devniques is an IT services and technology company in Karachi, Pakistan. Its wor
 - [Home](https://devniques.com/): Devniques – Smart Technology Solutions.
 - [Devniques MDM](https://devniques.com/devniques-mdm/): Mobile Device Management (MDM) for businesses.
 - [AI Automation & Chatbots](https://devniques.com/ai-automation/): AI automation and chatbots, from everyday tasks to intelligent workflows.
-- [Microsoft 365](https://devniques.com/microsoft-365/): Microsoft 365 licensing, setup, migration and support for businesses in Karachi, Pakistan, from a local Microsoft partner.
+- [Microsoft 365](https://devniques.com/microsoft-365/): Microsoft 365 licensing, setup, migration and support for businesses, from our base in Karachi, Pakistan, from a local Microsoft partner.
 - [Blog](https://devniques.com/blog/): What Devniques does, in short.
-- [Best ERP Software in Pakistan](https://devniques.com/blog/best-erp-software-pakistan/): What to look for in ERP software in Pakistan — inventory, sales, accounts, HR and payroll in one system, and how Devniques builds it for businesses in Karachi, Pakistan.
-- [Best CRM Software in Pakistan](https://devniques.com/blog/best-crm-software-pakistan/): What to look for in CRM software in Pakistan — leads, customers, follow-ups and sales pipeline in one place, and how Devniques builds it for businesses in Karachi, Pakistan.
+- [Best ERP Software in Pakistan](https://devniques.com/blog/best-erp-software-pakistan/): What to look for in ERP software in Pakistan — inventory, sales, accounts, HR and payroll in one system, and how Devniques builds it for businesses, from our base in Karachi, Pakistan.
+- [Best CRM Software in Pakistan](https://devniques.com/blog/best-crm-software-pakistan/): What to look for in CRM software in Pakistan — leads, customers, follow-ups and sales pipeline in one place, and how Devniques builds it for businesses, from our base in Karachi, Pakistan.
 - [Best AI Automation Companies in Pakistan](https://devniques.com/blog/best-ai-automation-companies-pakistan/): What to look for in an AI automation company in Pakistan — chatbots, workflow automation and business automation, and how Devniques delivers it in Karachi, Pakistan.
 - [Best HR & Payroll Software in Pakistan](https://devniques.com/blog/best-hr-payroll-software-pakistan/): What to look for in HR and payroll software in Pakistan — attendance, leave, tax, EOBI and payslips in one system, and how Devniques builds it in Karachi, Pakistan.
 - [Best IT Services Companies in Karachi](https://devniques.com/blog/best-it-services-companies-karachi/): What to look for in an IT services company in Karachi — managed IT, Microsoft 365, device management and support, and how Devniques delivers it in Karachi, Pakistan.
@@ -25,10 +25,10 @@ Devniques is an IT services and technology company in Karachi, Pakistan. Its wor
 - [Custom Software](https://devniques.com/#products): Custom software, websites and mobile apps — engineered for performance and designed for growth.
 - [Website Development](https://devniques.com/#products): Custom web development solutions engineered for performance, scalability, and business growth.
 - [Digital Marketing](https://devniques.com/#products): Result-driven digital marketing and SEO strategies tailored to your business — drive traffic, increase visibility, and grow your brand.
-- [ERP Software](https://devniques.com/#offer): Custom ERP software for businesses in Karachi, Pakistan — inventory, sales, purchasing, accounts, HR and payroll in one connected system. Your entire business. One clear view.
+- [ERP Software](https://devniques.com/#offer): Custom ERP software for businesses, from our base in Karachi, Pakistan — inventory, sales, purchasing, accounts, HR and payroll in one connected system. Your entire business. One clear view.
 - [CRM Software](https://devniques.com/#offer): CRM software that keeps every lead, customer, quotation and follow-up in one place, with lead capture from website and WhatsApp and a visual sales pipeline.
 - [HR & Payroll Software](https://devniques.com/#offer): Attendance, leave, payroll and payslips in one system — built for Pakistani tax, EOBI and bank transfer rules.
-- [IT Services & Managed IT](https://devniques.com/#offer): Managed IT services in Karachi — Microsoft 365, device management and support from one accountable local team.
+- [IT Services & Managed IT](https://devniques.com/#offer): Managed IT services from Karachi, Pakistan — Microsoft 365, device management and support from one accountable local team.
 - [Mobile App Development](https://devniques.com/#offer): Native and cross-platform mobile applications that deliver seamless user experiences.
 - [E-Commerce Solutions](https://devniques.com/#offer): Secure and user-friendly online stores that enhance customer experience and increase conversions.
 - [UI/UX Design](https://devniques.com/#offer): User-friendly interfaces and engaging experiences that improve usability and customer satisfaction.
