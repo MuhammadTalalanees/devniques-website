@@ -1,6 +1,6 @@
 # Devniques
 
-> Devniques offers MDM, AI automation and chatbots, custom software, websites and apps — digital solutions that simplify operations and help your business grow.
+> Devniques offers MDM, AI automation and chatbots, ERP software, CRM software, HR & payroll software, Microsoft 365, IT services and managed IT support, custom software, websites and mobile apps — digital solutions that simplify operations and help your business grow.
 
 Devniques is an IT services and technology company in Karachi, Pakistan. Its work is built around driving digital growth with smart technology solutions.
 
@@ -9,6 +9,7 @@ Devniques is an IT services and technology company in Karachi, Pakistan. Its wor
 - [Home](https://devniques.com/): Devniques – Smart Technology Solutions.
 - [Devniques MDM](https://devniques.com/devniques-mdm/): Mobile Device Management (MDM) for businesses.
 - [AI Automation & Chatbots](https://devniques.com/ai-automation/): AI automation and chatbots, from everyday tasks to intelligent workflows.
+- [Microsoft 365](https://devniques.com/microsoft-365/): Microsoft 365 licensing, setup, migration and support for businesses in Karachi, Pakistan, from a local Microsoft partner.
 - [Blog](https://devniques.com/blog/): What Devniques does, in short.
 - [Book Your MDM Demo](https://devniques.com/mdm-demo/): Book a demo of Devniques MDM.
 - [Contact Us](https://devniques.com/contact/): Contact Devniques and request a quote.
@@ -18,15 +19,22 @@ Devniques is an IT services and technology company in Karachi, Pakistan. Its wor
 - [Custom Software](https://devniques.com/#products): Custom software, websites and mobile apps — engineered for performance and designed for growth.
 - [Website Development](https://devniques.com/#products): Custom web development solutions engineered for performance, scalability, and business growth.
 - [Digital Marketing](https://devniques.com/#products): Result-driven digital marketing and SEO strategies tailored to your business — drive traffic, increase visibility, and grow your brand.
-- [ERP & CRM Systems](https://devniques.com/#products): Bring inventory, payroll, sales and customer relationships together in one connected system. Your entire business. One clear view.
+- [ERP Software](https://devniques.com/#offer): Custom ERP software for businesses in Karachi, Pakistan — inventory, sales, purchasing, accounts, HR and payroll in one connected system. Your entire business. One clear view.
+- [CRM Software](https://devniques.com/#offer): CRM software that keeps every lead, customer, quotation and follow-up in one place, with lead capture from website and WhatsApp and a visual sales pipeline.
+- [HR & Payroll Software](https://devniques.com/#offer): Attendance, leave, payroll and payslips in one system — built for Pakistani tax, EOBI and bank transfer rules.
+- [IT Services & Managed IT](https://devniques.com/#offer): Managed IT services in Karachi — Microsoft 365, device management and support from one accountable local team.
+- [Mobile App Development](https://devniques.com/#offer): Native and cross-platform mobile applications that deliver seamless user experiences.
+- [E-Commerce Solutions](https://devniques.com/#offer): Secure and user-friendly online stores that enhance customer experience and increase conversions.
+- [UI/UX Design](https://devniques.com/#offer): User-friendly interfaces and engaging experiences that improve usability and customer satisfaction.
+- [Maintenance & Support](https://devniques.com/#offer): Managed IT services and staff augmentation — reliable support and skilled resources to scale your operations.
 
 ## Products
 
 - [Devniques MDM](https://devniques.com/devniques-mdm/): Manage and secure phones, tablets, laptops and POS devices from one console — enrollment, policies, apps and remote lock/wipe. One Platform. Total Device Control. Enterprise-Grade Security.
 - [Buzzflo Suite](https://devniques.com/#products): Part of the Devniques product suite.
-- [Signvero](https://devniques.com/#products): Part of the Devniques product suite.
+- [Signvero](https://devniques.com/#products): Digital signage product in the Devniques suite.
 - [Post Marrow Email](https://devniques.com/#products): Devniques email product.
-- [Microsoft 365](https://devniques.com/#products): Microsoft 365 products and services offered by Devniques.
+- [Microsoft 365](https://devniques.com/microsoft-365/): Microsoft 365 licensing, setup, migration and support offered by Devniques, a Microsoft partner in Pakistan.
 - [Hospital Management](https://devniques.com/#products): Management software for hospitals and healthcare operations.
 - [Itmenaan](https://devniques.com/#products): Part of the Devniques product suite.
 - [TrackOnMoves Fleet](https://devniques.com/#products): Fleet tracking and management.
