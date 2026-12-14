@@ -25,10 +25,10 @@ Devniques is an IT services and technology company in Karachi, Pakistan. Its wor
 - [Custom Software](https://devniques.com/#products): Custom software, websites and mobile apps — engineered for performance and designed for growth.
 - [Website Development](https://devniques.com/#products): Custom web development solutions engineered for performance, scalability, and business growth.
 - [Digital Marketing](https://devniques.com/#products): Result-driven digital marketing and SEO strategies tailored to your business — drive traffic, increase visibility, and grow your brand.
-- [ERP Software](https://devniques.com/#offer): Custom ERP software for businesses, from our base in Karachi, Pakistan — inventory, sales, purchasing, accounts, HR and payroll in one connected system. Your entire business. One clear view.
-- [CRM Software](https://devniques.com/#offer): CRM software that keeps every lead, customer, quotation and follow-up in one place, with lead capture from website and WhatsApp and a visual sales pipeline.
-- [HR & Payroll Software](https://devniques.com/#offer): Attendance, leave, payroll and payslips in one system — built for Pakistani tax, EOBI and bank transfer rules.
-- [IT Services & Managed IT](https://devniques.com/#offer): Managed IT services from Karachi, Pakistan — Microsoft 365, device management and support from one accountable local team.
+- [ERP Software](https://devniques.com/#offer-erp): Custom ERP software for businesses, from our base in Karachi, Pakistan — inventory, sales, purchasing, accounts, HR and payroll in one connected system. Your entire business. One clear view.
+- [CRM Software](https://devniques.com/#offer-crm): CRM software that keeps every lead, customer, quotation and follow-up in one place, with lead capture from website and WhatsApp and a visual sales pipeline.
+- [HR & Payroll Software](https://devniques.com/#offer-hrpayroll): Attendance, leave, payroll and payslips in one system — built for Pakistani tax, EOBI and bank transfer rules.
+- [IT Services & Managed IT](https://devniques.com/#offer-itservices): Managed IT services from Karachi, Pakistan — Microsoft 365, device management and support from one accountable local team.
 - [Mobile App Development](https://devniques.com/#offer): Native and cross-platform mobile applications that deliver seamless user experiences.
 - [E-Commerce Solutions](https://devniques.com/#offer): Secure and user-friendly online stores that enhance customer experience and increase conversions.
 - [UI/UX Design](https://devniques.com/#offer): User-friendly interfaces and engaging experiences that improve usability and customer satisfaction.

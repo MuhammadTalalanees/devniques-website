@@ -1430,6 +1430,17 @@ document.querySelectorAll('.service-card[data-svc]').forEach(c => {
   c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openServiceModal(c.dataset.svc); } });
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeServiceModal(); });
+// Deep link: /#offer-<service> opens that service from our services section
+(function(){
+  var m = location.hash.match(/^#offer-([a-z]+)$/);
+  if(!m) return;
+  var card = document.querySelector('.service-card[data-svc="' + m[1] + '"]');
+  if(!card) return;
+  setTimeout(function(){
+    document.getElementById('offer').scrollIntoView({behavior:'smooth'});
+    openServiceModal(m[1]);
+  }, 600);
+})();
 
 // ===== MOTION: loader -> body.loaded =====
 (function(){
