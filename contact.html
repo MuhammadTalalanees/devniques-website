@@ -148,6 +148,7 @@ header.ln-nav.scrolled{background:#002237}
     <form id="ctForm" action="https://formsubmit.co/info@devniques.com" method="POST">
       <input type="hidden" name="_subject" value="New Contact Form — Devniques Website">
       <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_replyto" value="">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_next" value="https://devniques.com/contact/?sent=1">
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
@@ -414,6 +415,10 @@ addEventListener('scroll', () => { const n = document.getElementById('nav'); if(
   });
   form.addEventListener('submit', function(e){
     e.preventDefault();
+    var subj = form.querySelector('[name="_subject"]');
+    if(subj) subj.value = 'New enquiry — ' + (field('Service') || 'General') + (field('Name') ? ' — ' + field('Name') : '') + ' | Devniques Website';
+    var rt = form.querySelector('[name="_replyto"]');
+    if(rt) rt.value = field('Email');
     if(fail) fail.style.display = 'none';
     if(ok) ok.classList.remove('show');
     var original = btn ? btn.innerHTML : '';
