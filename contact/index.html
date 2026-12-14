@@ -192,15 +192,27 @@ header.ln-nav.scrolled{background:#002237}
           <option>Maintenance &amp; Support</option>
           <option>Other</option>
         </select>
-        <div class="f-group" id="planGroup" style="display:none;margin-top:16px"><label>Microsoft 365 Plan</label>
-          <select name="Plan" id="planSelect">
-            <option value="">Select a plan…</option>
-            <option>Business Basic</option>
-            <option>Business Standard</option>
-            <option>Business Premium</option>
-          </select>
-        </div>
         <p class="step-err"></p>
+      </div>
+
+      <div class="form-step" id="planStep">
+        <div class="step-q">Which Microsoft 365 plan?</div>
+        <p class="step-sub">Pick a plan, or choose &ldquo;Not sure yet&rdquo; and we will guide you.</p>
+        <div class="svc-grid">
+          <button type="button" class="svc-opt plan-opt" data-plan="Business Basic"><i class="fa-brands fa-microsoft"></i>Business Basic</button>
+          <button type="button" class="svc-opt plan-opt" data-plan="Business Standard"><i class="fa-brands fa-microsoft"></i>Business Standard</button>
+          <button type="button" class="svc-opt plan-opt" data-plan="Business Premium"><i class="fa-brands fa-microsoft"></i>Business Premium</button>
+          <button type="button" class="svc-opt plan-opt" data-plan=""><i class="fa-solid fa-circle-question"></i>Not sure yet</button>
+        </div>
+        <select name="Plan" id="planSelect" style="display:none" aria-hidden="true" tabindex="-1">
+          <option value="">Select a plan…</option>
+          <option>Business Basic</option>
+          <option>Business Standard</option>
+          <option>Business Premium</option>
+        </select>
+        <div class="step-nav">
+          <button type="button" class="step-back" data-back><i class="fa-solid fa-arrow-left"></i> Back</button>
+        </div>
       </div>
 
       <div class="form-step">
@@ -494,73 +506,118 @@ addEventListener('scroll', () => { const n = document.getElementById('nav'); if(
 </style>
 
 <script>
-/* One-question-at-a-time contact form: Step 1 service, Step 2 message, Step 3 details.
+/* One-question-at-a-time contact form: Step 1 service, (Microsoft 365 plan step),
+   message with a ready-made short text per service, then details.
    Field names unchanged, so the existing FormSubmit send + fallback keep working. */
 (function(){
   var form = document.getElementById('ctForm');
   if(!form) return;
-  var steps = form.querySelectorAll('.form-step');
   var bar = document.getElementById('stepBarFill');
   var count = document.getElementById('stepCount');
   var svcSelect = document.getElementById('serviceSelect');
-  var planGroup = document.getElementById('planGroup');
   var planSelect = document.getElementById('planSelect');
+  var msg = form.querySelector('[name="Message"]');
+  var allSteps = Array.prototype.slice.call(form.querySelectorAll('.form-step'));
+  var planStep = document.getElementById('planStep');
   var current = 0;
+  var msgEdited = false;
+  var lastTemplate = '';
 
+  var TEMPLATES = {
+    'ERP Software': 'Assalamualaikum, we are interested in ERP software for our business. Please share details, pricing and a demo.',
+    'CRM Software': 'Assalamualaikum, we are interested in CRM software to manage our leads and customers. Please share details and pricing.',
+    'HR & Payroll Software': 'Assalamualaikum, we are interested in HR & payroll software for our company. Please share details and pricing.',
+    'IT Services & Managed IT': 'Assalamualaikum, we are interested in IT services / managed IT support for our business. Please share details.',
+    'AI Automation': 'Assalamualaikum, we are interested in AI automation for our business processes. Please share details and possibilities.',
+    'Microsoft 365': 'Assalamualaikum, we are interested in Microsoft 365 for our team. Please share pricing and setup details.',
+    'Devniques MDM': 'Assalamualaikum, we are interested in Devniques MDM to manage our devices. Please share details and a demo.',
+    'Custom Software': 'Assalamualaikum, we want custom software built for our business. Please contact us to discuss our requirements.',
+    'Website Development': 'Assalamualaikum, we need a website for our business. Please share details and pricing.',
+    'Mobile App Development': 'Assalamualaikum, we want a mobile app for our business. Please contact us to discuss our requirements.',
+    'E-Commerce Solutions': 'Assalamualaikum, we want an online store for our business. Please share details and pricing.',
+    'UI/UX Design': 'Assalamualaikum, we are interested in UI/UX design for our product. Please share details.',
+    'Digital Marketing & SEO': 'Assalamualaikum, we are interested in digital marketing / SEO for our business. Please share details.',
+    'Maintenance & Support': 'Assalamualaikum, we need maintenance & support for our existing system. Please share details.',
+    'Other': 'Assalamualaikum, I have an enquiry. Please contact me to discuss.'
+  };
+
+  function steps(){
+    return allSteps.filter(function(s){
+      return s !== planStep || svcSelect.value === 'Microsoft 365';
+    });
+  }
   function show(n){
-    current = n;
-    steps.forEach(function(s, i){ s.classList.toggle('active', i === n); });
-    if(bar) bar.style.width = ((n + 1) / steps.length * 100) + '%';
-    if(count) count.textContent = 'Step ' + (n + 1) + ' of ' + steps.length;
-    var first = steps[n].querySelector('textarea, input:not([type=hidden])');
-    if(first && n > 0) setTimeout(function(){ first.focus({preventScroll:true}); }, 60);
+    var list = steps();
+    current = Math.max(0, Math.min(n, list.length - 1));
+    allSteps.forEach(function(s){ s.classList.remove('active'); });
+    list[current].classList.add('active');
+    if(bar) bar.style.width = ((current + 1) / list.length * 100) + '%';
+    if(count) count.textContent = 'Step ' + (current + 1) + ' of ' + list.length;
+    var first = list[current].querySelector('textarea, input:not([type=hidden])');
+    if(first && current > 0) setTimeout(function(){ first.focus({preventScroll:true}); }, 60);
   }
-  function err(step, msg){
-    var e = steps[step].querySelector('.step-err');
-    if(e){ e.textContent = msg; e.style.display = msg ? 'block' : 'none'; }
+  function err(stepEl, text){
+    var e = stepEl.querySelector('.step-err');
+    if(e){ e.textContent = text; e.style.display = text ? 'block' : 'none'; }
   }
-  function valid(step){
-    if(step === 0){
-      if(!svcSelect.value){ err(0, 'Please choose what you need first.'); return false; }
-      err(0, ''); return true;
+  function prefill(){
+    var t = TEMPLATES[svcSelect.value] || '';
+    if(msg && (!msgEdited || msg.value === lastTemplate)){
+      msg.value = t;
+      lastTemplate = t;
     }
-    if(step === 1){
-      var m = form.querySelector('[name="Message"]');
-      if(!m.value.trim()){ err(1, 'Tell us a little about your project.'); m.focus(); return false; }
-      err(1, ''); return true;
-    }
-    return true;
   }
+  if(msg) msg.addEventListener('input', function(){
+    msgEdited = msg.value !== lastTemplate;
+  });
 
-  form.querySelectorAll('.svc-opt').forEach(function(b){
+  form.querySelectorAll('.svc-opt[data-service]').forEach(function(b){
     b.addEventListener('click', function(){
-      form.querySelectorAll('.svc-opt').forEach(function(x){ x.classList.remove('selected'); });
+      form.querySelectorAll('.svc-opt[data-service]').forEach(function(x){ x.classList.remove('selected'); });
       b.classList.add('selected');
       svcSelect.value = b.getAttribute('data-service');
-      var isM365 = svcSelect.value === 'Microsoft 365';
-      if(planGroup) planGroup.style.display = isM365 ? '' : 'none';
-      if(!isM365 && planSelect) planSelect.value = '';
-      err(0, '');
+      if(svcSelect.value !== 'Microsoft 365' && planSelect) planSelect.value = '';
+      prefill();
       setTimeout(function(){ show(1); }, 220);
     });
   });
+  form.querySelectorAll('.plan-opt').forEach(function(b){
+    b.addEventListener('click', function(){
+      form.querySelectorAll('.plan-opt').forEach(function(x){ x.classList.remove('selected'); });
+      b.classList.add('selected');
+      if(planSelect) planSelect.value = b.getAttribute('data-plan');
+      setTimeout(function(){ show(current + 1); }, 220);
+    });
+  });
   form.querySelectorAll('[data-next]').forEach(function(b){
-    b.addEventListener('click', function(){ if(valid(current)) show(current + 1); });
+    b.addEventListener('click', function(){
+      var stepEl = steps()[current];
+      if(stepEl.querySelector('[name="Message"]') && !msg.value.trim()){
+        err(stepEl, 'Tell us a little about your project.'); msg.focus(); return;
+      }
+      err(stepEl, '');
+      show(current + 1);
+    });
   });
   form.querySelectorAll('[data-back]').forEach(function(b){
     b.addEventListener('click', function(){ show(current - 1); });
   });
 
   // Preselect from ?service= (e.g. Microsoft 365 pricing buttons)
-  var pre = new URLSearchParams(location.search).get('service');
+  var params = new URLSearchParams(location.search);
+  var pre = params.get('service');
   if(pre){
     var btn = form.querySelector('.svc-opt[data-service="' + pre + '"]');
     if(btn){
       btn.classList.add('selected');
       svcSelect.value = pre;
-      if(planGroup) planGroup.style.display = pre === 'Microsoft 365' ? '' : 'none';
-      var plan = new URLSearchParams(location.search).get('plan');
-      if(plan && planSelect) planSelect.value = plan;
+      var plan = params.get('plan');
+      if(plan && planSelect){
+        planSelect.value = plan;
+        var pb = form.querySelector('.plan-opt[data-plan="' + plan + '"]');
+        if(pb) pb.classList.add('selected');
+      }
+      prefill();
     }
   }
   show(0);
