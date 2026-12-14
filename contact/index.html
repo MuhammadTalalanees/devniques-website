@@ -386,7 +386,7 @@ addEventListener('scroll', () => { const n = document.getElementById('nav'); if(
 })();
 </script>
 <script>
-/* Contact form: send via FormSubmit AJAX (12s timeout) so a FormSubmit outage
+/* Contact form: send via FormSubmit AJAX (35s timeout — FormSubmit is slow) so a FormSubmit outage
    never dumps the visitor on an error page. On success show #sentOk; on failure
    show #sendFail with a prefilled mailto + WhatsApp fallback. No-JS still posts natively. */
 (function(){
@@ -417,9 +417,9 @@ addEventListener('scroll', () => { const n = document.getElementById('nav'); if(
     if(fail) fail.style.display = 'none';
     if(ok) ok.classList.remove('show');
     var original = btn ? btn.innerHTML : '';
-    if(btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
+    if(btn){ btn.disabled = true; btn.textContent = 'Sending… please wait'; }
     var ctrl = new AbortController();
-    var timer = setTimeout(function(){ ctrl.abort(); }, 12000);
+    var timer = setTimeout(function(){ ctrl.abort(); }, 35000);
     fetch('https://formsubmit.co/ajax/info@devniques.com', { method: 'POST', body: new FormData(form), signal: ctrl.signal, headers: { 'Accept': 'application/json' } })
       .then(function(r){ clearTimeout(timer); if(!r.ok) throw new Error('HTTP ' + r.status); return r.json().catch(function(){ return {}; }); })
       .then(function(){
